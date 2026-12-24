@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0096-unique-binary-search-trees](https://github.com/asijayetin/LeetCode/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/asijayetin/LeetCode/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/asijayetin/LeetCode/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/asijayetin/LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0523-continuous-subarray-sum](https://github.com/asijayetin/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0836-rectangle-overlap](https://github.com/asijayetin/LeetCode/tree/master/0836-rectangle-overlap) |
@@ -826,4 +827,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0547-number-of-provinces](https://github.com/asijayetin/LeetCode/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/asijayetin/LeetCode/tree/master/0841-keys-and-rooms) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/asijayetin/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
